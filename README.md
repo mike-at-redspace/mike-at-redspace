@@ -12,14 +12,10 @@ I occasionally tinker with ideas on [CodePen](https://codepen.io/mike-at-redspac
 A little about me…
 ------------------
 
--   🇨🇦 Canadian, living a couple of hours east of Toronto in [Belleville, Ontario](https://en.wikipedia.org/wiki/Belleville,_Ontario).
-
--   ❤️ Happily married to Amanda, with two wonderful adult kids, Logan & Kaity. Somehow, they're grown-ups now. I'm still processing that.
-
--   🧠 Addicted to problem-solving. I live for that little dopamine hit when a half-baked idea finally clicks into place.
-
--   🎨 Frontend obsessed. I appreciate good design, thoughtful APIs, clean code, and the kind of details most people probably won't notice.
-
--   🍺 Craft beer enthusiast. It's hard to pick a favourite, but [Forgotten Lake Blueberry Ale](https://www.lowbrewco.com/forgotten-lake/) from Low Life Barrel House comes pretty close.
+-   🇨🇦 Canadian, based in [Belleville, Ontario](https://en.wikipedia.org/wiki/Belleville,_Ontario?utm_source=chatgpt.com).
+-   ❤️ Married to Amanda, proud dad to Logan & Kaity (somehow adults now).
+-   🧠 Problem solver. Occasionally to an unhealthy degree.
+-   🎨 Frontend obsessed. Design systems, good APIs, clean code, tiny details.
+-   🍺 Craft beer enthusiast. [Forgotten Lake Blueberry Ale](https://www.lowbrewco.com/forgotten-lake/?utm_source=chatgpt.com) is hard to beat.
 
 If you've got an interesting project, a ridiculous frontend problem, or just want to talk design systems, feel free to [connect with me on LinkedIn](https://www.linkedin.com/in/mvardy/).
