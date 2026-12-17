@@ -1,19 +1,25 @@
-Hi I'm Mike Vardy! 👋 
+Hi, I'm Mike Vardy! 👋
+======================
 
-I am a Senior Full Stack Web Dev with a decade of experience helping brands tell their story online. Currently I work full time for [REDspace](redspace.com) and I geek out over clean code, sleek interfaces, and buttery smooth UX. I sometimes blog on [Dev.to](https://dev.to/mike-at-redspace) or you can find me on tinkering on [CodePen](https://codepen.io/mike-at-redspace).
+I'm a **Lead Design Systems Engineer at Skydance**, frontend obsessed and endlessly curious about the space where design and engineering meet.
 
-# Did you know…?
+I've spent over a decade building for the web, with a focus on frontend engineering, design systems, and scalable UI architecture. I care about good interfaces, maintainable code, and making the web better to build for. I'm a sucker for well-crafted components, semantic design tokens, clever abstractions, and the occasional rabbit hole that probably didn't need to be explored (but absolutely did).
 
-- 🇨🇦  I am Canadian & live just couple hours east of Toronto in [Bellville, Ontario](https://en.wikipedia.org/wiki/Belleville,_Ontario).
-- 👨‍👩‍👧‍👦  My wonderful wife Amanda and I have 2 amazing teenagers, Logan & Kaity ❤️
-- 🤔  I am addictive to problem solving, I live to chase the dopamine-reward rush when code works as intended
-- 🍺  I love craft beer, it's hard to pick a favourite but [FORGOTTEN LAKE BLUEBERRY ALE](https://www.lowbrewco.com/forgotten-lake/) comes pretty close
+I geek out over design systems, frontend architecture, developer experience, and making the gap between Figma and production a little smaller.
 
-If you have an interesting project you can read my [sales pitch](https://mike-at-redspace.github.io/me/) or connect with me on [LinkedIn](https://www.linkedin.com/in/mvardy/).
+I occasionally tinker with ideas on [CodePen](https://codepen.io/mike-at-redspace).
 
-![github contribution grid snake animation](https://raw.githubusercontent.com/mike-at-redspace/mike-at-redspace/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)![github contribution grid snake animation](https://raw.githubusercontent.com/mike-at-redspace/mike-at-redspace/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+A little about me…
+------------------
 
-<br>
+-   🇨🇦 Canadian, living a couple of hours east of Toronto in [Belleville, Ontario](https://en.wikipedia.org/wiki/Belleville,_Ontario).
 
-![](https://raw.githubusercontent.com/mike-at-redspace/github-stats-transparent/output/generated/overview.svg)
-![](https://raw.githubusercontent.com/mike-at-redspace/github-stats-transparent/output/generated/languages.svg)
+-   ❤️ Happily married to Amanda, with two wonderful adult kids, Logan & Kaity. Somehow, they're grown-ups now. I'm still processing that.
+
+-   🧠 Addicted to problem-solving. I live for that little dopamine hit when a half-baked idea finally clicks into place.
+
+-   🎨 Frontend obsessed. I appreciate good design, thoughtful APIs, clean code, and the kind of details most people probably won't notice.
+
+-   🍺 Craft beer enthusiast. It's hard to pick a favourite, but [Forgotten Lake Blueberry Ale](https://www.lowbrewco.com/forgotten-lake/) from Low Life Barrel House comes pretty close.
+
+If you've got an interesting project, a ridiculous frontend problem, or just want to talk design systems, feel free to [connect with me on LinkedIn](https://www.linkedin.com/in/mvardy/).
